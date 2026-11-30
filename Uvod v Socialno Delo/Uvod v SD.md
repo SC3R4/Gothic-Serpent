@@ -164,24 +164,16 @@ POKLICNA PRAKSA ppt 63  
 Abraham Flexner > trdil da SD ni poklic  
 
 - 5 nacel profesionalizacije  
-    
-
-1. Zagotavitev delovnih mest s polnim delovnim casom  
-    
-2. Oblikovanje poklicnih organizacij  
-    
-3. Razvoj ustreznega uzobrazevalnega sistema  
-    
-4. Pridobitev licenc za opravljanje poklicnih storitev 
-    
-5. Sprejem kodeksa poklicne etike  
-    
+	1. Zagotavitev delovnih mest s polnim delovnim casom  
+	2. Oblikovanje poklicnih organizacij  
+	3. Razvoj ustreznega uzobrazevalnega sistema  
+	4. Pridobitev licenc za opravljanje poklicnih storitev 
+	5. Sprejem kodeksa poklicne etike  
 
 Polivalentno in monovalentno SD  
 
-- Mono_____ > delas z ali mladimi ali s starimi ali z druzino,... 
-    
-- Poli_____ > ce npr delas v nekem malem mestecu, tam delas z vsem / vsemi > s starimi, mladimi, brezdomci, ponujas zdravnisko pomoc,...
+- Mono_____ -> delas z ali mladimi ali s starimi ali z druzino,... 
+- Poli_____ -> ce npr delas v nekem malem mestecu, tam delas z vsem / vsemi > s starimi, mladimi, brezdomci, ponujas zdravnisko pomoc,...
 
 ---
 # Metode
@@ -190,12 +182,9 @@ Analitski pojmi  
 
 Zastrow metode delil na 3 ravni  
 
-1. Mikro > delo s posameznikom in vodenje primera 
-    
-2. Mezo > delo s skupino, skupinska terapija, druzinska terapija > vprasanje ali je to SD ali psihterapija  
-    
-3. Makro > skupnostno socialno delo, upravljanje  
-    
+1. Mikro -> delo s posameznikom in vodenje primera 
+2. Mezo -> delo s skupino, skupinska terapija, druzinska terapija > vprasanje ali je to SD ali psihterapija  
+3. Makro -> skupnostno socialno delo, upravljanje  
 
 Ppt 113 - 3 ravni metod kot jih imamo mi sedaj  
 

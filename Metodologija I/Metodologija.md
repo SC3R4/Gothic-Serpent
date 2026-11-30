@@ -1,3 +1,7 @@
+```table-of-contents
+option1: value1
+option2: value2
+```
 # 1.ppt - slajd 27  
 
 Objektivnost - smo odprti tudi za informacije, ki nasprotujejo nasim pogledom 
