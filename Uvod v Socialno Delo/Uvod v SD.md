@@ -1,3 +1,7 @@
+```table-of-contents
+option1: value1
+option2: value2
+```
 # Socialni konstruktivizem  
 
 OZNACEVALEC-OZNACENEC  
