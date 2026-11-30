@@ -2,7 +2,7 @@
 option1: value1
 option2: value2
 ```
-VDOOS
+# VDOOS
 	Osebno vodenje
 		1. Vodimo k dogovrjenim ciljem
 		2. oseben odziv v odnosih, ki se vzpostavljajo
