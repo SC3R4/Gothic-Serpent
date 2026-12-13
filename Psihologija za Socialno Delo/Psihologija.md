@@ -10,7 +10,7 @@ Regresiven razvoj  
 Proba predvidet razvoj glede na pretekle dogodke  
 
 - Kako lahko pomagamo otroku, mladostniku, odraslemu cez slabe izkusnje, mu pomagamo premestit razne izpade... > Kako vplivat na razvoj, da bo lahko spet normalno zazivel  
-- Kaj spodbuja ali ovira razvoj, da clovek napreduje  
+- Kaj spodbuja ali ovira razvoj, da clovek napreduje  a
 - Kako cloveka nauciti na novo pisat, hodit, pokazat v javnosti (zaradi socialne anksioznosi) 
 
 ---
