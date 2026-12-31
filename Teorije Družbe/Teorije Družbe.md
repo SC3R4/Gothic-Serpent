@@ -101,3 +101,13 @@ Spoznanje o neenakosti: Neenakost se ne odraža le v denarju ali materialnih dob
 - Ker so med tistimi, ki živijo v revščini ali na njenem robu, nadpovprečno zastopani starejši, ljudje z nižjo izobrazbo, politični abstinenti, prvirženci tradicionalnih vrednot in osebe z izrazitejšo nacionalistilno orientacijo so revni sloji priročen bazen desničarskih političnih strank.
 
 ---
+# Sistemi
+
+## Vrste procesov
+- **trojni sistemi** – fizične, tehnične naprave.
+- **Organski sistemi** – biološki organizmi.
+- **Psihični sistemi** – zavest, doživljanje posameznika.
+- **Socialni sistemi** – ti se na drugem (črtkanem) nivoju nadalje delijo na:
+	- **interakcijske** (stik iz oči v oči, prisotnost),
+	- **organizacijske** (članstvo, odločitve)   
+	- **družbene** (najobsežnejši socialni sistem, npr. funkcionalni podsistemi kot pravo, ekonomija, znanost).
