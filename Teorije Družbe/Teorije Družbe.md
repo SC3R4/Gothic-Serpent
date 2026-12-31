@@ -104,10 +104,13 @@ Spoznanje o neenakosti: Neenakost se ne odraža le v denarju ali materialnih dob
 # Sistemi
 
 ## Vrste procesov
-- **trojni sistemi** – fizične, tehnične naprave.
-- **Organski sistemi** – biološki organizmi.
-- **Psihični sistemi** – zavest, doživljanje posameznika.
-- **Socialni sistemi** – ti se na drugem (črtkanem) nivoju nadalje delijo na:
+- **strojni sistemi** – mehanski procesi (fizične, tehnične naprave)
+- **Organski sistemi** – bio-kemični procesi (biološki organizmi)
+- **Psihični sistemi** – miselni procesi (zavest, doživljanje posameznika)
+- **Socialni sistemi** – komunikacijski procesi:
 	- **interakcijske** (stik iz oči v oči, prisotnost),
 	- **organizacijske** (članstvo, odločitve)   
 	- **družbene** (najobsežnejši socialni sistem, npr. funkcionalni podsistemi kot pravo, ekonomija, znanost).
+
+## Osmislitveni procesi
+Psihični in socialni sistemi so osmislitveni, saj je njihovi temeljni medij **smisel**. Ključna razlika je v načinu proizvajanja, saj psihični sistemi proizvajajo smisel v mislih, socialni pa proizvajajo smisel v komunikaciji. Povezana sta skupaj, saj
