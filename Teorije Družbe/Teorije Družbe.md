@@ -113,4 +113,115 @@ Spoznanje o neenakosti: Neenakost se ne odraža le v denarju ali materialnih dob
 	- **družbene** (najobsežnejši socialni sistem, npr. funkcionalni podsistemi kot pravo, ekonomija, znanost).
 
 ## Osmislitveni procesi
-Psihični in socialni sistemi so osmislitveni, saj je njihovi temeljni medij **smisel**. Ključna razlika je v načinu proizvajanja, saj psihični sistemi proizvajajo smisel v mislih, socialni pa proizvajajo smisel v komunikaciji. Povezana sta skupaj, saj
+
+Psihični in socialni sistemi so osmislitveni, saj je njihovi temeljni medij **smisel**. Ključna razlika je v načinu proizvajanja, saj psihični sistemi proizvajajo smisel v mislih, socialni pa proizvajajo smisel v komunikaciji. Povezana sta skupaj, saj brez zavesti ni komunikacije, vendar se same neposredno ne prelivajo v samo komunikacijo.
+
+## Okolje Sistema - Družbeni Sistem
+
+**Okolje sistema** je označeno z lastnostmi:
+- spremembe
+- raznolikost
+- kompleksnost
+- kontingenčnost (nepredvidljivost / možnost, da so stvari tudi drugačne)
+
+Delni sistemi
+- **Percepcijski delni sistem (zaznavanje, sprejemanje informacij iz okolja):** sprejema signale/informacije iz okolja in jih usmerja naprej v sistem.
+- **Integracijski delni sistem (ohranjanje kohezije, norm, solidarnosti):** usklajuje elemente znotraj sistema, vzdržuje ravnovesje in pogoje za delovanje.
+- **Mobilizacijski delni sistem (pridobivanje in razporejanje virov/energije):** zbira in prerazporeja vire (energijo, sredstva, podporo).
+- **Akcijski delni sistem (ciljno usmerjanje / delovanje v okolju):** izvaja dejanja navzven proti okolju .
+
+Hierarhije med delnimi sistemi
+- **Kibernetska (= usmerjevalna) hierarhija** (modre polne puščice): okolje → percepcijski → integracijski → mobilizacijski → akcijski → okolje
+- **Energetska hierarhija (= pogojev)** (rdeče črtkane puščice v obratni smeri): akcijski → mobilizacijski → integracijski → percepcijski
+
+Tabela sistemskih funkcij:
+
+| **Sistemske funkcije** | SIS                                          | TE                  | MI              |
+| ---------------------- | -------------------------------------------- | ------------------- | --------------- |
+| /                      | **Vegetativni**                              | **Animalni**        | **Družbeni**    |
+| **Percepcijski**       | Absorbcijski (sprejemni)                     | Senzorični          | Kulturni        |
+| **Integracijski**      | Asimilacijski (povezovalni, npr fotosinteza) | Aferantni (dovodni) | Socializacijski |
+| **Mobilizacijski**     | Disimilacijski (razkrojevalni)               | Eferantni (odvodni) | Politični       |
+| **Akcijski**           | Eliminiacijski (izločevalni)                 | Motorični           | Ekonomski       |
+
+Tabela sistemskih interakcij 
+
+| Sistemske interakcije               | Vegetativni                   | Animalni                      | Družbeni                                     |
+| ----------------------------------- | ----------------------------- | ----------------------------- | -------------------------------------------- |
+| Odnos do okolja - dejavnost         | pasivnost                     | aktivnost                     | kreativnost                                  |
+| Odnos do okolja - produkti          | izločki                       | gibanje + fizični učinki      | fizični učinki + misleno (re)interpretiranje |
+| Spremembe                           | prilagajanje organizma okolju | prilagajanje organizma okolju | prilagajanje okolja organizmu                |
+| Posledice (v stopnji kompleksnosti) | biološka kompleksnost         | biološka kompleksnost         | socialna kompleksnost                        |
+
+
+---
+
+# Marksizem
+
+## Definicija
+
+"Ekonomska baza družbe je 'realna osnova', ki se na njej dviga pravna in politična nadstavba, ki ji ustrezajo določene oblike družbene zavesti" - Karl Marx
+
+Klasični marksizem dojema odnos med ekonomsko bazo in nadstavbo kot oblik dialektike, ne pa kot enosmeren odnos. Čeprav ekonomska baza močno oblikuje inštitucije in ideologijo, legalno-politične strukture ter kulturo povratno vplivajo na ekonomsko življenje in ga utrjujejo in spreminjajo.
+
+## Nadstavba
+
+Nadstavba je sestavljena iz **pravno-politične nadgradnje** in **oblik družbene zavesti:**
+- **Pravno-politična nadgradnja** -> je sestavljena iz države, prava in politike
+- **Oblike družbene zavesti** -> so znanost, filozofija, religija in kultura (pod kulturo spada tudi umetnost)
+## Ekonomska baza
+
+Ekonomska baza je sestavljena iz **produkcijskih sil** in **produkcijskih odnosov**:
+- **Produkcijske sile** -> produkcijska sredstva (surovine, izdelki, tehnologija) + delovna sila (kvalifikacije in veščine)
+- **Produkcijski odnosi** -> Odnos med ljudmi v procesu proizvodnje dobrin (stvari in storitev)
+
+---
+# Simbolni interakcionizem
+
+## Sociološke paradigme
+
+| **Paradigma**                  | **Razumevanje družbe**                                                                                           | **Vloga posameznika / smer vpliva**                                                                                                   |
+| ------------------------------ | ---------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| **Funkcionalizem**             | Sistemska celota medsebojno povezanih delov s specializiranimi funkcijami (npr. AGIL).                           | Posameznik prevzema vloge; vedenje je posledica sistemske strukture.                                                                  |
+| **Marksizem**                  | Razredno pogojena (konfliktna) stratifikacija; dinamika med ekonomsko bazo (primarno) in nadstavbo (sekundarno). | Kolektivni dejavnik sprememb (proletariat kot razred _zase_); poudarjena dvosmerna/povratna napetost.                                 |
+| **Simbolični interakcionizem** | Nenehen proces interakcije med akterji, ki se prilagajajo in (re)interpretirajo situacijo.                       | Ni zgolj odvisen od družbenih ali bioloških »dejstev«; deluje na podlagi pomenov in simbolov, ki jih pripisuje predmetom in dogodkom. |
+## Definicija
+
+**Temeljna izhodišča simbolnega interakcionizma (Herbert Blumer)**:
+- Ljudje ne reagiramo zgolj na zunanje (družbene) ali notranje (organske) dražljaje, temveč delujemo na podlagi pomenov, ki jih pripisujemo predmetom in dogodkom.
+- Pomeni niso vnaprej dani ali fiksni, ampak nastajajo, se razvijajo in spreminjajo v procesu interakcije.
+- Pomeni so rezultat interpretativnih postopkov (pogajanj), v katerih akterji prilagajajo definicije položaja in tehtajo možnosti.
+
+## Primer razvoja pisave in razlike med pojmi
+
+### Znak, pomen, simbol in stvarnost
+
+- **Znak:** element s fizično ali vzročno povezavo z nečim drugim (npr. beseda _drevo_ kot zaporedje črk).
+- **Pomen:** ideja ali koncept, povezan z znakom/simbolom; interpretacija, ki se pripisuje elementu.
+- **Simbol:** nekaj, kar predstavlja abstraktnejši koncept ali idejo ter je kulturno/kolektivno bolj fiksirano (npr. _drevo_ kot simbol življenja, rasti ali družinskega drevesa).
+- **Stvar(nost):** dejanski fizikalni obstoj v resničnem svetu, neodvisen od našega zaznavanja in v celoti nikoli neposredno dosegljiv (npr. fizično drevo z lastnostmi, kot so vrsta, listi in lubje).
+
+### Prehod od piktogramov do klinopisa
+
+Razvoj zapisov (od okoli 3100 pr. n. št. do 700 pr. n. št.) ponazarja abstrakcijo znakov: od **piktografskih/slikovnih oblik** (npr. sumerski piktogrami) prek **poenostavljenih in zasukanih različic** do **klinopisa**, kjer slikovna podobnost večinoma izgine in prevladujejo klinasti potezi.
+
+## Etnometodologija in dokumentarna metoda
+
+### Bistvo etnometodologije
+
+- Raziskuje, kako člani družbe opazujejo, opisujejo in hkrati soustvarjajo (konstruirajo) družbeni red.
+- **Družbeni red** je razumljen kot fikcija oziroma videz reda, ki deluje, ker ga člani tako razumejo in razlagajo.
+- Ključno vprašanje: kako ljudem uspeva ustvarjati ta vtis urejenosti in smiselnosti.
+
+### Harold Garfinkel; Ključni mehanizmi
+
+- **Indeksikalnost:** pomen izraza ali dejanja je odvisen od konteksta (npr. _pomežik_ je lahko flirt, šala ali fiziološki odziv; _tukaj_ nima stalnega pomena zunaj situacije).
+- **Refleksivnost** in **dokumentarna metoda** sta prav tako navedeni kot postopka, s katerima ljudje družbeni svet naredijo smiseln in ustvarijo videz reda.
+
+### Dokumentarna metoda v praksi
+
+- **Vsebina in izvor:** vraža o črni mački kot slabem znamenju izhaja iz srednjeveških povezav s čarovništvom; razširjenost pa se kulturno razlikuje (npr. v večjem delu Evrope in Amerike pogosto nesreča, v nekaterih azijskih kontekstih, kot je Japonska, pa pogosto simbol sreče ali zaščite).
+- **Trije koraki metode:**
+	1. **Izbira** poljubne značilnosti dogodka izmed neskončnega števila značilnosti.
+	2. **Definiranje** pomena te značilnosti glede na vnaprej predpostavljeni »osnovni vzorec«.
+	3. **Interpretiranje** razumljenega pomena kot dokaza za ta »osnovni vzorec« (npr. _»črna mačka pomeni nesrečo, ker se mi je to že zgodilo«_).
